@@ -1,0 +1,53 @@
+centre_id,name,district,taluk_id,lat,lon,capacity_people
+THI-1,Govt HS Cherunniyoor,Thiruvananthapuram,T01,8.7257,76.7539,300
+THI-2,Govt VHSS Vellanad,Thiruvananthapuram,T02,8.5618,77.0553,500
+THI-3,Govt HSS Ayiroopara,Thiruvananthapuram,T04,8.60635,76.91154,200
+THI-4,Govt HSS Chavadinada,Thiruvananthapuram,T04,8.40173,77.01264,500
+KOL-1,Gov Higher secondary school kulasekharapuram,Kollam,T05,9.0933,76.49553,160
+KOL-2,GHSS Puthur,Kollam,T07,9.044,76.71,600
+KOL-3,GHSS PUNALUR,Kollam,T09,9.01947,76.92226,150
+KOL-4,SMHSS kottara,Kollam,T07,8.9,76.74,500
+PAT-1,Devaswam Board HSS,Pathanamthitta,T14,9.33251,76.54992,1500
+PAT-2,M G M Auditorium Thekkemala,Pathanamthitta,T11,9.3281,76.7088,4000
+PAT-3,GHS konni,Pathanamthitta,T11,9.22782,76.85153,500
+PAT-4,Kendriya vidyalayam Adoor,Pathanamthitta,T10,9.16083,76.7187,450
+ALA-1,SNDP SYPS Sreekandesvaram,Alappuzha,T17,9.80072,76.35799,400
+ALA-2,Kandamamgalam HSS,Alappuzha,T17,9.70434,76.30572,1500
+ALA-3,s.n.m.h.s.s purakkad,Alappuzha,T15,9.36269,76.362,2000
+ALA-4,"Govt. HSS , Puliyoor",Alappuzha,T16,9.30114,76.58628,500
+KOT-1,Brahmamangalam Vocational Higher Secondary School,Kottayam,T25,9.81602,76.42395,4500
+KOT-2,Govt VHSS Vayala,Kottayam,T24,9.72169,76.57864,300
+KOT-3,"Govt. HSS, Thekkekkara",Kottayam,T24,9.67848,76.78123,250
+KOT-4,Town Hall,Kottayam,T21,9.45132,76.53586,1600
+IDU-1,Little Flower Girls Higher Seceondery School,Idukki,T26,10.09309,77.04839,200
+IDU-2,GHS Adimali,Idukki,T26,10.0143,76.9567,500
+IDU-3,Govt VHSS Thattakuzha,Idukki,T28,9.8868,76.81585,350
+IDU-4,StPhilominas HSc Upputhara,Idukki,T27,9.7056,77.0194,500
+ERN-1,Sree Sankara arts college Mattur,Ernakulam,T30,10.17367,76.43909,2500
+ERN-2,"St.Gregory's School,Kuzhuppilly",Ernakulam,T32,10.11478,76.20067,3000
+ERN-3,"Govt.High School, Pezhakkappilly",Ernakulam,T35,10.01731,76.5661,800
+ERN-4,S.N College Kedamangalam,Ernakulam,T34,10.00946,76.45263,2500
+THR-1,"GLPS ,cheruthuruthy",Thrissur,T40,10.7395,76.27602,100
+THR-2,GMUP School,Thrissur,T37,10.50279,76.0595,500
+THR-3,KSUPS Thottipal,Thrissur,T39,10.4015,76.24918,661
+THR-4,Sokkarso Management Mala,Thrissur,T39,10.2343,76.27473,1000
+PAL-1,GVHSS CHERPULASSERY,Palakkad,T45,10.88214,76.31088,300
+PAL-2,"IES SCHOOL, MUDAVANNUR, MEZHATHUR (P.O), 679534",Palakkad,T45,10.7944,76.1398,500
+PAL-3,KCK AUDITORIUM,Palakkad,T43,10.69681,76.65672,500
+PAL-4,SREEVALSAM AUDITORIUM,Palakkad,T42,10.65787,76.49957,250
+MAL-1,GHSS POOKOTTUMPADAM,Malappuram,T48,11.24457,76.30444,560
+MAL-2,GOVT.HS THRIKKULAM BLOCK-1,Malappuram,T52,11.0422,75.9095,600
+MAL-3,GHS Pandikkad,Malappuram,T47,11.10301,76.23395,500
+MAL-4,VVMHSS Marakkara,Malappuram,T51,10.96622,76.02684,1500
+KOZ-1,Madapally boys high school,Kozhikode,T55,11.6487,75.56957,1000
+KOZ-2,GUPS Thiruvannur,Kozhikode,T53,11.38333,75.8,500
+KOZ-3,Government Arts and Science College,Kozhikode,T53,11.21361,75.79833,2500
+WAY-1,Crescent Public School Panamaram,Wayanad,T56,11.75694,76.08119,600
+WAY-2,GLPS Korome,Wayanad,T56,11.74372,75.87664,500
+WAY-3,WMOcollege,Wayanad,T58,11.64444,76.11612,2000
+KAN-1,Koyyam govt HSS,Kannur,T60,12.02777,75.45755,1200
+KAN-2,"GOVT.HSS, CHAVASSERY",Kannur,T61,11.94848,75.61445,120
+KAN-3,MOKERI EAST UP SCHOOL,Kannur,T61,11.77688,75.57069,250
+KAS-1,GHSSMogralputhur,Kasaragod,T63,12.55555,74.96239,400
+KAS-2,GHSSParappa,Kasaragod,T62,12.37001,75.24508,150
+KAS-3,GVHSSKanhangadSouth,Kasaragod,T62,12.29604,75.09886,200

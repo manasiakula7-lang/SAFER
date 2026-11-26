@@ -1,0 +1,10 @@
+date,wave,lat,lon,action,note
+2027-07-02,4,11.58821,76.06796,close,landslide road in Vythiri
+2027-07-05,1,11.58821,76.06796,open,road in Vythiri cleared
+2027-07-02,1,10.99373,76.46298,close,landslide road in Mannarkad
+2027-07-02,3,10.00089,76.59966,close,landslide road in Kothamangalam
+2027-07-05,1,10.00089,76.59966,open,road in Kothamangalam cleared
+2027-07-04,2,11.80349,76.00532,close,landslide road in Mananthavady
+2027-07-02,3,10.43491,76.26591,close,landslide road in Mukundapuram
+2027-07-05,1,10.43491,76.26591,open,road in Mukundapuram cleared
+2027-07-03,3,9.41791,76.48719,close,flooded road in Kuttanad

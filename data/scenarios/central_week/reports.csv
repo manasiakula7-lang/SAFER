@@ -1,0 +1,9 @@
+date,wave,kind,text,taluk_id,people,days,centre_id,food,water,med
+2027-08-11,1,need,"890 people stranded in Thodupuzha, need food and drinking water",T28,890,3,,,,
+2027-08-12,2,need,"660 people stranded in Paravur, need food, water and medicines",T36,660,3,,,,
+2027-08-13,1,need,"920 people stranded in Kodungallur, need drinking water",T38,920,3,,,,
+2027-08-14,4,need,"1700 people stranded in Mukundapuram, need medicines and food",T39,1700,3,,,,
+2027-08-11,1,need,"1000 people stranded in Muvattupuzha, need food and drinking water",T35,1000,3,,,,
+2027-08-12,2,need,"360 people stranded in Kuttanad, need food, water and medicines",T19,360,3,,,,
+2027-08-13,2,road_block,"Landslide blocks the main road in Thodupuzha, 90 people cut off",T28,90,4,,,,
+2027-08-14,1,stock,"Flood water entered the store at Govt VHSS Thattakuzha, part of the food stock lost",T28,,,IDU-3,-1500,-2000,0

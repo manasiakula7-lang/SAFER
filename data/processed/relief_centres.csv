@@ -1,0 +1,53 @@
+centre_id,district,name,lat,lon,taluk_id,lsg,village,ownership,capacity_people,flood100_m,road_km,road_node,cluster_camps,cluster_capacity
+THI-1,Thiruvananthapuram,Govt HS Cherunniyoor,8.7257,76.7539,T01,Cherunniyoor,Cherunniyoor,Government,300,0.0,0.14,20374,92,6784
+THI-2,Thiruvananthapuram,Govt VHSS Vellanad,8.5618,77.0553,T02,Vellanad Gramapanchayat,Vellanad,Government,500,0.0,0.27,23679,58,4560
+THI-3,Thiruvananthapuram,Govt HSS Ayiroopara,8.60635,76.91154,T04,Pothencode,Ayiroopara,Government,200,0.0,0.24,22251,74,5291
+THI-4,Thiruvananthapuram,Govt HSS Chavadinada,8.40173,77.01264,T04,Venganoor,Venganoor,Government,500,0.0,0.86,23489,52,4815
+KOL-1,Kollam,Gov Higher secondary school kulasekharapuram,9.0933,76.49553,T05,Kulasekharapuram,Kulasekharapuram,Government ,160,0.0,0.19,14782,107,7165
+KOL-2,Kollam,GHSS Puthur,9.044,76.71,T07,Kulakkada,Puthur,Principal,600,0.0,0.4,19645,77,7418
+KOL-3,Kollam,GHSS PUNALUR,9.01947,76.92226,T09,Punalur Municipality,Punalur,MUNICIPAL SECRETARY PUNALUR ,150,0.0,0.09,22324,77,3367
+KOL-4,Kollam,SMHSS kottara,8.9,76.74,T07,Pooyappally,Pooyappally,Vishwanatha Pillai,500,0.0,0.27,20180,76,6101
+PAT-1,Pathanamthitta,Devaswam Board HSS,9.33251,76.54992,T14,Kadapra,,,1500,0.0,0.66,16182,122,15138
+PAT-2,Pathanamthitta,M G M Auditorium Thekkemala,9.3281,76.7088,T11,Kozhencherry,,,4000,0.0,0.17,19535,134,16811
+PAT-3,Pathanamthitta,GHS konni,9.22782,76.85153,T11,Konni,,,500,0.0,0.23,21595,68,7040
+PAT-4,Pathanamthitta,Kendriya vidyalayam Adoor,9.16083,76.7187,T10,Pallickal,,,450,0.0,0.13,19777,142,25046
+ALA-1,Alappuzha,SNDP SYPS Sreekandesvaram,9.80072,76.35799,T17,Paanavally,Paanavally,Govt,400,0.0,0.55,12384,57,6865
+ALA-2,Alappuzha,Kandamamgalam HSS,9.70434,76.30572,T17,Kadakkarapally,Kadakkarapally,Manager ,1500,0.0,0.32,10320,53,9870
+ALA-3,Alappuzha,s.n.m.h.s.s purakkad,9.36269,76.362,T15,Purakkad,Purakkad,"Manager, SNDP, Purakkad",2000,0.0,0.46,12575,101,16740
+ALA-4,Alappuzha,"Govt. HSS , Puliyoor",9.30114,76.58628,T16,Puliyoor ,Puliyoor,Govt.,500,0.0,0.14,16979,181,15333
+KOT-1,Kottayam,Brahmamangalam Vocational Higher Secondary School,9.81602,76.42395,T25,Chembu,Pambadi,Private,4500,0.0,0.11,13570,81,22534
+KOT-2,Kottayam,Govt VHSS Vayala,9.72169,76.57864,T24,kadaplamattam,Koruthodu,Govt,300,0.0,0.08,16682,80,6645
+KOT-3,Kottayam,"Govt. HSS, Thekkekkara",9.67848,76.78123,T24,Erattupetta,Vechoor,Govt.,250,0.0,0.41,20698,55,5827
+KOT-4,Kottayam,Town Hall,9.45132,76.53586,T21,Changanassery Municipality,Kadaplmattam,Govt,1600,0.0,0.63,15691,191,22815
+IDU-1,Idukki,Little Flower Girls Higher Seceondery School,10.09309,77.04839,T26,Munnar,Munnar,Private,200,0.0,0.25,23661,43,3044
+IDU-2,Idukki,GHS Adimali,10.0143,76.9567,T26,Adimali,Mannamkandam,Government,500,0.0,0.14,22909,140,13444
+IDU-3,Idukki,Govt VHSS Thattakuzha,9.8868,76.81585,T28,Udumbanoor,Udumbanoor,Government,350,0.0,0.74,21141,89,7031
+IDU-4,Idukki,StPhilominas HSc Upputhara,9.7056,77.0194,T27,Upputhara,Upputhara,Private,500,0.0,0.97,23528,53,5005
+ERN-1,Ernakulam,Sree Sankara arts college Mattur,10.17367,76.43909,T30,Kalady,Mattoor,,2500,0.0,0.35,13848,175,35593
+ERN-2,Ernakulam,"St.Gregory's School,Kuzhuppilly",10.11478,76.20067,T32,Kuzhuppilly Grama Panchayat,Kuzhuppilly,,3000,0.0,0.66,7899,139,37847
+ERN-3,Ernakulam,"Govt.High School, Pezhakkappilly",10.01731,76.5661,T35,Paipra Gramapanchayat,Mulavoor,,800,0.0,0.15,16376,104,12834
+ERN-4,Ernakulam,S.N College Kedamangalam,10.00946,76.45263,T34,Ezhikkara Grama Panchayat,Ezhikkara,,2500,0.0,0.63,14093,91,7757
+THR-1,Thrissur,"GLPS ,cheruthuruthy",10.7395,76.27602,T40,Vallathole Nagar,Cheruthuruthi,Government,100,0.0,0.24,9472,81,2751
+THR-2,Thrissur,GMUP School,10.50279,76.0595,T37,Engandiyur,Engandiyur,Government,500,0.0,0.23,6263,112,8392
+THR-3,Thrissur,KSUPS Thottipal,10.4015,76.24918,T39,Parappookkara,Thottippal,HM,661,0.0,0.76,8826,95,9008
+THR-4,Thrissur,Sokkarso Management Mala,10.2343,76.27473,T39,Mala Panchayat,Vadama,Private,1000,0.0,0.46,9576,98,14287
+PAL-1,Palakkad,GVHSS CHERPULASSERY,10.88214,76.31088,T45,Cherpulassery,CHERPULASSERY,GOVT,300,0.0,0.37,10588,94,3757
+PAL-2,Palakkad,"IES SCHOOL, MUDAVANNUR, MEZHATHUR (P.O), 679534",10.7944,76.1398,T45,Thrithala,THRITHALA,Private,500,0.0,0.07,7098,48,4624
+PAL-3,Palakkad,KCK AUDITORIUM,10.69681,76.65672,T43,Koduvayoor,KODUVAYUR-1,Govt,500,0.0,0.52,18571,130,7681
+PAL-4,Palakkad,SREEVALSAM AUDITORIUM,10.65787,76.49957,T42,Kavassery,Kavassery,PRABHAKARAN,250,0.0,0.14,14909,47,3272
+MAL-1,Malappuram,GHSS POOKOTTUMPADAM,11.24457,76.30444,T48,AMARAMBALAM,KALIKAV,Government,560,0.0,0.25,10366,136,18499
+MAL-2,Malappuram,GOVT.HS THRIKKULAM BLOCK-1,11.0422,75.9095,T52,TIRURANGADI MUNICIPALITY,TIRURANGADI,GOVT,600,0.0,0.18,4564,134,20208
+MAL-3,Malappuram,GHS Pandikkad,11.10301,76.23395,T47,Pandikkad,Pandikkad,GOVT Building,500,0.0,0.59,8537,125,12142
+MAL-4,Malappuram,VVMHSS Marakkara,10.96622,76.02684,T51,Marakkara,Marakkara,private,1500,0.0,0.53,5777,134,20911
+KOZ-1,Kozhikode,Madapally boys high school,11.6487,75.56957,T55,Onchiyam,,Govt,1000,0.0,1.95,2898,91,7600
+KOZ-2,Kozhikode,GUPS Thiruvannur,11.38333,75.8,T53,Panniyankara ,,Govt,500,0.0,0.92,3960,119,7941
+KOZ-3,Kozhikode,Government Arts and Science College,11.21361,75.79833,T53,,,Govt,2500,0.0,0.31,3924,196,31391
+WAY-1,Wayanad,Crescent Public School Panamaram,11.75694,76.08119,T56,Panamaram,Panamaram,Private,600,0.0,0.92,6599,61,6530
+WAY-2,Wayanad,GLPS Korome,11.74372,75.87664,T56,Thondernadu,Thondarnad,Government,500,0.0,0.54,4380,165,20205
+WAY-3,Wayanad,WMOcollege,11.64444,76.11612,T58,Muttil,Muttil South,Government,2000,0.0,0.66,6823,148,24862
+KAN-1,Kannur,Koyyam govt HSS,12.02777,75.45755,T60,Chengalayi,Chengalayi,Govt.,1200,0.0,1.25,2459,134,17598
+KAN-2,Kannur,"GOVT.HSS, CHAVASSERY",11.94848,75.61445,T61,IRITTY MUNCIPALITY,CHAVASSERY,GOVERMENT,120,0.0,0.55,3141,78,6160
+KAN-3,Kannur,MOKERI EAST UP SCHOOL,11.77688,75.57069,T61,MOKERI,MOKERI,MANAGEMENT,250,0.0,0.03,2946,78,5480
+KAS-1,Kasaragod,GHSSMogralputhur,12.55555,74.96239,T63,Mogral,Kudlu,Government,400,0.0,0.35,267,65,5376
+KAS-2,Kasaragod,GHSSParappa,12.37001,75.24508,T62,,Parappa,Government,150,0.0,0.08,1575,47,2867
+KAS-3,Kasaragod,GVHSSKanhangadSouth,12.29604,75.09886,T62,,Kanhangad,Government,200,0.0,0.14,975,65,4771

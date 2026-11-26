@@ -1,0 +1,10 @@
+date,wave,lat,lon,action,note
+2027-08-11,3,9.94375,76.9772,close,landslide road in Thodupuzha
+2027-08-14,1,9.94375,76.9772,open,road in Thodupuzha cleared
+2027-08-12,2,10.15132,76.22336,close,flooded road in Paravur
+2027-08-11,4,10.3536,76.13031,close,flooded road in Kodungallur
+2027-08-14,1,10.3536,76.13031,open,road in Kodungallur cleared
+2027-08-12,2,10.39216,76.28807,close,landslide road in Mukundapuram
+2027-08-12,4,9.99038,76.57799,close,flooded road in Muvattupuzha
+2027-08-15,1,9.99038,76.57799,open,road in Muvattupuzha cleared
+2027-08-11,4,9.42706,76.45294,close,flooded road in Kuttanad

@@ -1,0 +1,4 @@
+date,wave,kind,text,taluk_id,people,days,centre_id,food,water,med
+2027-08-02,1,need,"300 people stranded in Kuttanad, need food and drinking water",T19,300,3,,,,
+2027-08-02,3,road_block,"Landslide blocks the road in Vythiri, 80 people cut off",,80,4,,,,
+2027-08-03,1,stock,"Store flooded at the relief centre, food lost",,,,PAT-1,-1500,-2000,0

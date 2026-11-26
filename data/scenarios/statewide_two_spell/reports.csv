@@ -1,0 +1,9 @@
+date,wave,kind,text,taluk_id,people,days,centre_id,food,water,med
+2027-07-02,1,need,"1450 people stranded in Vythiri, need food and drinking water",T58,1450,3,,,,
+2027-07-03,2,need,"1740 people stranded in Mannarkad, need food, water and medicines",T44,1740,3,,,,
+2027-07-04,2,need,"660 people stranded in Kothamangalam, need drinking water",T33,660,3,,,,
+2027-07-05,2,need,"870 people stranded in Mananthavady, need medicines and food",T56,870,3,,,,
+2027-07-02,3,need,"3730 people stranded in Mukundapuram, need food and drinking water",T39,3730,3,,,,
+2027-07-03,4,need,"610 people stranded in Kuttanad, need food, water and medicines",T19,610,3,,,,
+2027-07-04,2,road_block,"Landslide blocks the main road in Thodupuzha, 100 people cut off",T28,100,4,,,,
+2027-07-05,1,stock,"Flood water entered the store at Crescent Public School Panamaram, part of the food stock lost",T56,,,WAY-1,-1500,-2000,0

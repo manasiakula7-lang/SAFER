@@ -1,0 +1,10 @@
+date,wave,lat,lon,action,note
+2027-08-10,4,9.38574,76.57881,close,flooded road in Thiruvalla
+2027-08-13,1,9.38574,76.57881,open,road in Thiruvalla cleared
+2027-08-08,4,9.3631,76.4471,close,flooded road in Kuttanad
+2027-08-09,4,9.32373,76.81391,close,landslide road in Ranni
+2027-08-12,1,9.32373,76.81391,open,road in Ranni cleared
+2027-08-10,4,9.44717,76.65393,close,flooded road in Mallappally
+2027-08-10,1,9.30009,76.62756,close,flooded road in Chengannur
+2027-08-13,1,9.30009,76.62756,open,road in Chengannur cleared
+2027-08-09,3,9.26185,76.78113,close,landslide road in Kozhenchery

@@ -1,0 +1,70 @@
+{
+ "south_deluge": {
+  "name": "Simulated: South Kerala deluge",
+  "description": "A deep depression stalls over central Travancore for a week. Pathanamthitta, Kottayam and Alappuzha take the heaviest rain; rivers spill into Kuttanad.",
+  "start": "2027-08-04",
+  "end": "2027-08-17",
+  "days": 14,
+  "people_per_unit": 0.0955,
+  "peak_people": 1800000,
+  "peak_date": "2027-08-10",
+  "worst_taluks": [
+   "Thiruvalla",
+   "Kuttanad",
+   "Ranni"
+  ],
+  "road_events": 9,
+  "reports": 8
+ },
+ "malabar_cloudburst": {
+  "name": "Simulated: Malabar hill cloudburst",
+  "description": "Two short, very intense bursts over the Wayanad and Nilambur hills. Landslides cut ghat roads; the coast is mostly spared.",
+  "start": "2027-07-26",
+  "end": "2027-08-03",
+  "days": 9,
+  "people_per_unit": 0.0409,
+  "peak_people": 399999,
+  "peak_date": "2027-07-31",
+  "worst_taluks": [
+   "Vythiri",
+   "Sulthanbathery",
+   "Mananthavady"
+  ],
+  "road_events": 9,
+  "reports": 8
+ },
+ "central_week": {
+  "name": "Simulated: Central Kerala flood week",
+  "description": "A seven-day burst over the Periyar and Chalakudy basins. Ernakulam, Thrissur and Idukki are hit hardest; the peak comes on day 4.",
+  "start": "2027-08-10",
+  "end": "2027-08-16",
+  "days": 7,
+  "people_per_unit": 0.072,
+  "peak_people": 1199999,
+  "peak_date": "2027-08-13",
+  "worst_taluks": [
+   "Thodupuzha",
+   "Paravur",
+   "Kodungallur"
+  ],
+  "road_events": 9,
+  "reports": 8
+ },
+ "statewide_two_spell": {
+  "name": "Simulated: Statewide two-spell monsoon",
+  "description": "A long, active monsoon: a first spell over the north, a short break, then a stronger spell sweeping the whole state from Kasaragod to Thiruvananthapuram.",
+  "start": "2027-06-20",
+  "end": "2027-07-07",
+  "days": 18,
+  "people_per_unit": 0.0943,
+  "peak_people": 2999999,
+  "peak_date": "2027-07-04",
+  "worst_taluks": [
+   "Vythiri",
+   "Mannarkad",
+   "Kothamangalam"
+  ],
+  "road_events": 9,
+  "reports": 8
+ }
+}

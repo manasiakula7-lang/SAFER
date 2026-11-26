@@ -1,0 +1,12 @@
+{
+ "GAT": 0.65,
+ "Rainfall total": 0.48,
+ "2018 relief camps": 0.22,
+ "GAT top-4 hit": "2/4",
+ "peak_day_pred": "2019-08-09",
+ "pred_statewide_peak_with_2018_K": 4834871,
+ "actual_statewide_peak_in_camps": 287585,
+ "actual_peak_source": "official update 12 Aug 2019, 11am (PTI via The Wire)",
+ "K_2018": 0.17581270130856727,
+ "K_2019_implied": 0.0105
+}

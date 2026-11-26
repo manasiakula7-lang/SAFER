@@ -1,0 +1,150 @@
+{
+  "2018": {
+    "Share by need": {
+      "need_met_pct": 63.46,
+      "worst_taluk_pct": 13.16,
+      "worst_district_pct": 34.34,
+      "gini_taluk": 0.18,
+      "failed_deliveries": 5.8,
+      "shipments": 14799.2,
+      "stock_left_pct": 1.22
+    },
+    "Home centre only": {
+      "need_met_pct": 60.22,
+      "worst_taluk_pct": 22.02,
+      "worst_district_pct": 23.8,
+      "gini_taluk": 0.211,
+      "failed_deliveries": 0.0,
+      "shipments": 2736.6,
+      "stock_left_pct": 6.14
+    },
+    "Optimiser (LP)": {
+      "need_met_pct": 64.0,
+      "worst_taluk_pct": 6.42,
+      "worst_district_pct": 8.04,
+      "gini_taluk": 0.266,
+      "failed_deliveries": 0.0,
+      "shipments": 1487.2,
+      "stock_left_pct": 2.72
+    },
+    "Coordinated share": {
+      "need_met_pct": 63.78,
+      "worst_taluk_pct": 22.06,
+      "worst_district_pct": 39.48,
+      "gini_taluk": 0.161,
+      "failed_deliveries": 1.8,
+      "shipments": 20708.6,
+      "stock_left_pct": 3.04
+    },
+    "Coordinated share + fairness reallocation": {
+      "need_met_pct": 63.92,
+      "worst_taluk_pct": 22.36,
+      "worst_district_pct": 39.86,
+      "gini_taluk": 0.16,
+      "failed_deliveries": 1.4,
+      "shipments": 20884.0,
+      "stock_left_pct": 2.9
+    },
+    "Coordinated + hand-tuned fairness tilt + reallocation": {
+      "need_met_pct": 63.62,
+      "worst_taluk_pct": 28.2,
+      "worst_district_pct": 41.5,
+      "gini_taluk": 0.139,
+      "failed_deliveries": 3.0,
+      "shipments": 21151.4,
+      "stock_left_pct": 3.26
+    },
+    "MAPPO (centralised) + fairness reallocation": {
+      "need_met_pct": 63.84,
+      "worst_taluk_pct": 30.32,
+      "worst_district_pct": 40.88,
+      "gini_taluk": 0.135,
+      "failed_deliveries": 5.4,
+      "shipments": 21911.4,
+      "stock_left_pct": 2.62
+    },
+    "MAPPO + federated (FedAvg) + fairness reallocation": {
+      "need_met_pct": 63.5,
+      "worst_taluk_pct": 29.7,
+      "worst_district_pct": 42.04,
+      "gini_taluk": 0.133,
+      "failed_deliveries": 4.2,
+      "shipments": 18374.2,
+      "stock_left_pct": 2.8
+    }
+  },
+  "2024_test": {
+    "Share by need": {
+      "need_met_pct": 56.38,
+      "worst_taluk_pct": 9.68,
+      "worst_district_pct": 22.2,
+      "gini_taluk": 0.193,
+      "failed_deliveries": 0.0,
+      "shipments": 7581.8,
+      "stock_left_pct": 7.14
+    },
+    "Home centre only": {
+      "need_met_pct": 54.1,
+      "worst_taluk_pct": 26.56,
+      "worst_district_pct": 28.1,
+      "gini_taluk": 0.201,
+      "failed_deliveries": 0.0,
+      "shipments": 1513.0,
+      "stock_left_pct": 16.44
+    },
+    "Optimiser (LP)": {
+      "need_met_pct": 57.94,
+      "worst_taluk_pct": 2.96,
+      "worst_district_pct": 12.92,
+      "gini_taluk": 0.24,
+      "failed_deliveries": 0.0,
+      "shipments": 1246.0,
+      "stock_left_pct": 16.7
+    },
+    "Coordinated share": {
+      "need_met_pct": 56.82,
+      "worst_taluk_pct": 27.86,
+      "worst_district_pct": 28.34,
+      "gini_taluk": 0.184,
+      "failed_deliveries": 0.0,
+      "shipments": 22439.0,
+      "stock_left_pct": 18.28
+    },
+    "Coordinated share + fairness reallocation": {
+      "need_met_pct": 57.14,
+      "worst_taluk_pct": 28.02,
+      "worst_district_pct": 28.5,
+      "gini_taluk": 0.183,
+      "failed_deliveries": 0.0,
+      "shipments": 24182.0,
+      "stock_left_pct": 17.88
+    },
+    "Coordinated + hand-tuned fairness tilt + reallocation": {
+      "need_met_pct": 56.0,
+      "worst_taluk_pct": 29.98,
+      "worst_district_pct": 30.24,
+      "gini_taluk": 0.166,
+      "failed_deliveries": 0.0,
+      "shipments": 24539.6,
+      "stock_left_pct": 19.46
+    },
+    "MAPPO (centralised) + fairness reallocation": {
+      "need_met_pct": 57.32,
+      "worst_taluk_pct": 29.84,
+      "worst_district_pct": 30.2,
+      "gini_taluk": 0.176,
+      "failed_deliveries": 0.0,
+      "shipments": 24404.0,
+      "stock_left_pct": 15.6
+    },
+    "MAPPO + federated (FedAvg) + fairness reallocation": {
+      "need_met_pct": 57.16,
+      "worst_taluk_pct": 21.24,
+      "worst_district_pct": 21.9,
+      "gini_taluk": 0.167,
+      "failed_deliveries": 0.0,
+      "shipments": 20872.4,
+      "stock_left_pct": 14.98
+    }
+  }
+}

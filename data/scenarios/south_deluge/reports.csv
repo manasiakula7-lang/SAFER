@@ -1,0 +1,9 @@
+date,wave,kind,text,taluk_id,people,days,centre_id,food,water,med
+2027-08-08,2,need,"730 people stranded in Thiruvalla, need food and drinking water",T14,730,3,,,,
+2027-08-09,2,need,"550 people stranded in Kuttanad, need food, water and medicines",T19,550,3,,,,
+2027-08-10,3,need,"930 people stranded in Ranni, need drinking water",T13,930,3,,,,
+2027-08-11,3,need,"340 people stranded in Mallappally, need medicines and food",T12,340,3,,,,
+2027-08-08,4,need,"1040 people stranded in Chengannur, need food and drinking water",T16,1040,3,,,,
+2027-08-09,4,need,"1580 people stranded in Kozhenchery, need food, water and medicines",T11,1580,3,,,,
+2027-08-10,2,road_block,"Landslide blocks the main road in Ranni, 80 people cut off",T13,80,4,,,,
+2027-08-11,1,stock,"Flood water entered the store at Devaswam Board HSS, part of the food stock lost",T14,,,PAT-1,-1500,-2000,0

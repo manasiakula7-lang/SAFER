@@ -1,0 +1,10 @@
+date,wave,lat,lon,action,note
+2027-07-30,1,11.5998,76.08074,close,landslide road in Vythiri
+2027-08-02,1,11.5998,76.08074,open,road in Vythiri cleared
+2027-07-30,4,11.6664,76.26302,close,landslide road in Sulthanbathery
+2027-07-29,4,11.74081,75.90041,close,landslide road in Mananthavady
+2027-08-01,1,11.74081,75.90041,open,road in Mananthavady cleared
+2027-07-31,1,11.29275,75.82142,close,landslide road in Kozhikode
+2027-07-31,1,11.32674,76.27173,close,landslide road in Nilambur
+2027-08-03,1,11.32674,76.27173,open,road in Nilambur cleared
+2027-07-30,3,11.56129,75.61089,close,landslide road in Quilandy

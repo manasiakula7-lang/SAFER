@@ -1,0 +1,17 @@
+{
+ "2018": {
+  "name": "Kerala floods, Aug 2018",
+  "file": "rain_2018_aug.csv",
+  "people_per_unit": 0.1758
+ },
+ "2019": {
+  "name": "Kerala floods, Aug 2019",
+  "file": "rain_2019_aug.csv",
+  "people_per_unit": 0.0106
+ },
+ "2024": {
+  "name": "Wayanad landslide, Jul 2024",
+  "file": "rain_2024_jul.csv",
+  "people_per_unit": 0.1758
+ }
+}
